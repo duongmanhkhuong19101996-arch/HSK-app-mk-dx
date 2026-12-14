@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.tuvung.hsk'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.tuvung.hsk'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    // data.js is large text; keep it uncompressed like the original APK
+    androidResources { noCompress 'js' }
+}
