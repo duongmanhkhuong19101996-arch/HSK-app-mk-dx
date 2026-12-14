@@ -1,22 +1,14 @@
-plugins {
-    id 'com.android.application'
-}
+plugins { id 'com.android.application' }
 android {
-    namespace 'com.tuvung.hsk'
+    namespace 'vn.hsk.tuvung'
     compileSdk 34
     defaultConfig {
-        applicationId 'com.tuvung.hsk'
+        applicationId 'vn.hsk.tuvung'
         minSdk 24
         targetSdk 34
-        versionCode 1
-        versionName '1.0'
+        versionCode 4
+        versionName '1.3'
     }
-    buildTypes {
-        release { minifyEnabled false }
-    }
-    compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
-    }
-    androidResources { noCompress 'js' }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }

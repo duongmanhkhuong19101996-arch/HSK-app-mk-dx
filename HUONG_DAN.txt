@@ -1,13 +1,10 @@
-BUILD APK BẰNG GITHUB (làm trên máy tính)
-1. Tạo repository mới trên github.com (ví dụ: tuvung-hsk).
-2. Giải nén file zip này. Bật hiện file ẩn để thấy thư mục .github.
-3. Đẩy toàn bộ NỘI DUNG thư mục lên repo (khuyên dùng git, vì kéo thả trên web hay bỏ sót thư mục .github):
-     git init && git add -A && git commit -m init
-     git branch -M main
-     git remote add origin https://github.com/TÊN_BẠN/tuvung-hsk.git
-     git push -u origin main
-4. Vào tab Actions > Build APK. Nếu chưa tự chạy, bấm Run workflow.
-5. Chạy xong (dấu tích xanh) > mở lần chạy > mục Artifacts > tải TuVungHSK-apk > giải nén ra app-debug.apk.
-6. Chép sang điện thoại, mở để cài (cho phép cài từ nguồn không xác định).
+TAO FILE APK (khong can cai gi tren may)
 
-LỖI BUILD: copy khoảng 30 dòng log quanh chữ "error" hoặc "FAILED" gửi lại để sửa.
+1. Tao tai khoan GitHub (mien phi), tao repository moi (Private cung duoc).
+2. Bam "uploading an existing file", keo THA TOAN BO noi dung thu muc nay
+   (ca thu muc .github, app, va cac file settings.gradle, build.gradle...) vao, bam Commit.
+   Luu y: thu muc .github la thu muc an, hay chon "tat ca" khi keo tha.
+3. Vao tab Actions > "Build APK" > doi khoang 3-5 phut den khi co dau tick xanh.
+4. Bam vao lan chay do > muc Artifacts > tai "TuVungHSK-apk" (file .zip, giai nen ra .apk).
+5. Chep .apk sang dien thoai Android, mo len, cho phep "cai tu nguon khong ro" neu may hoi.
+Neu Actions bao loi, gui noi dung loi cho minh de sua.
